@@ -8,8 +8,8 @@ floor infill), fine-tunes the detector on them, and measures Mars crater detecti
 Mars training data, against a no-erosion control, the original DeepMoon model, and training from scratch.
 
 ## Files
-- `final_experiments.ipynb`: all final-report experiments (Colab, T4 GPU, ~2 h). Run all; results save to Google Drive.
-- `milestone_experiments.ipynb`: milestone evaluation (pretrained model on Moon, eroded Moon and Mars).
+- `CS230_final_experiments.ipynb`: all final-report experiments (Colab, T4 GPU, ~2.5 h). Run all; results save to Google Drive.
+- `CS230_milestone_experiments_v3.ipynb`: milestone evaluation (pretrained model on Moon, eroded Moon and Mars).
 
 ## Data (downloaded automatically by the notebooks)
 - DeepMoon model and lunar dataset: https://zenodo.org/records/1133969 (Silburt et al. 2018)
